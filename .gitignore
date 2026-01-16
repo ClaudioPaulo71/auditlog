@@ -1,0 +1,12 @@
+# Ambientes Virtuais
+venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Banco de Dados Local (Docker cuida disso)
+postgres_data/
+
+# IDEs
+.vscode/
+.idea/
